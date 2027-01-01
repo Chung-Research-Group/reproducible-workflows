@@ -7,3 +7,9 @@ scikit-optimize==0.9.0
 xgboost==1.7.6
 ovito==3.13.0
 chemparse==0.3.2
+# The notebooks in stoi/, geo/, all/, and data_split/ also import these packages. The versions were not recorded.
+scipy
+shap
+matplotlib
+SciencePlots
+openpyxl
