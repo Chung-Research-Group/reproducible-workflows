@@ -13,4 +13,6 @@
 
 ## Citation
 
-If you use our data, please cite [our paper](https://)
+If you use our data, please cite [our paper](https://doi.org/10.1063/5.0307954):
+
+H. Kim, T. Lee, S. Hong, K.-H. Kim, and Y. G. Chung, "Data-driven prediction of ionic conductivity in solid-state electrolytes with machine learning and large language models," J. Chem. Phys. 164, 114502 (2026).
